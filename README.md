@@ -1,4 +1,4 @@
-# 🧩 Assignment 06 – Abstraction & Built-in Interfaces in C#
+# Abstraction & Built-in Interfaces in C#
 
 ---
 
@@ -11,10 +11,10 @@ The assignment consists of three mini-projects, each focusing on a specific OOP 
 
 ## 🧱 Project 01: 3D Point Class
 
-### 🎯 Goal
+### Goal
 Create a 3D Point class that demonstrates **constructor chaining**, **operator overloading**, and **object cloning** using the `ICloneable` interface.
 
-### 💡 Concepts Practiced
+###  Concepts Practiced
 - Constructor overloading and chaining  
 - Overriding `ToString()`  
 - Using `==` operator and comparison  
@@ -22,7 +22,7 @@ Create a 3D Point class that demonstrates **constructor chaining**, **operator o
 - Sorting arrays of objects  
 - Implementing the **`ICloneable`** interface  
 
-### 🧠 What I Learned
+###  What I Learned
 - How constructor chaining improves readability and reusability.  
 - How to properly override and use built-in methods like `ToString()` and `Equals()`.  
 - How `ICloneable` allows creating deep copies of objects.  
@@ -83,9 +83,9 @@ Design a system for an e-commerce platform to calculate discounts for various us
 ---
 
 4. Follow the console prompts for:
-   - 🧭 **Entering coordinates for points (Project 1)**  
-   - ➕ **Performing arithmetic operations (Project 2)**  
-   - 🛒 **Choosing user type and product details (Project 3)**  
+   -  **Entering coordinates for points (Project 1)**  
+   -  **Performing arithmetic operations (Project 2)**  
+   -  **Choosing user type and product details (Project 3)**  
 
 ---
 
